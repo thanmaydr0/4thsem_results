@@ -1,0 +1,1345 @@
+{
+  "5A": [
+    {
+      "__EMPTY": "Sl No.",
+      "__EMPTY_1": "USN",
+      "__EMPTY_2": "Name",
+      "__EMPTY_3": "Section"
+    },
+    {
+      "__EMPTY": 1,
+      "__EMPTY_1": "1CR24AI001",
+      "__EMPTY_2": "A H JEEVAN",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 2,
+      "__EMPTY_1": "1CR24AI002",
+      "__EMPTY_2": "AAKANSH YADAV",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 3,
+      "__EMPTY_1": "1CR24AI003",
+      "__EMPTY_2": "ABDUL HAKEEM K",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 4,
+      "__EMPTY_1": "1CR24AI004",
+      "__EMPTY_2": "ABHAY SHARMA",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 5,
+      "__EMPTY_1": "1CR24AI005",
+      "__EMPTY_2": "ABHIMANYU SINGH",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 6,
+      "__EMPTY_1": "1CR24AI006",
+      "__EMPTY_2": "ABHISHEK GOWDA S",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 7,
+      "__EMPTY_1": "1CR24AI007",
+      "__EMPTY_2": "ABHISHEK K",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 8,
+      "__EMPTY_1": "1CR24AI009",
+      "__EMPTY_2": "ADARSH KUMAR",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 9,
+      "__EMPTY_1": "1CR24AI011",
+      "__EMPTY_2": "AINI AHMED",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 10,
+      "__EMPTY_1": "1CR24AI012",
+      "__EMPTY_2": "AISHWARYA",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 11,
+      "__EMPTY_1": "1CR24AI013",
+      "__EMPTY_2": "AKASH S",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 12,
+      "__EMPTY_1": "1CR24AI015",
+      "__EMPTY_2": "ALI JAWAD FATMI",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 13,
+      "__EMPTY_1": "1CR24AI016",
+      "__EMPTY_2": "AMAN RAJ",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 14,
+      "__EMPTY_1": "1CR24AI017",
+      "__EMPTY_2": "ANIKETH A RATHOD",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 15,
+      "__EMPTY_1": "1CR24AI018",
+      "__EMPTY_2": "ANISHA BASU",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 16,
+      "__EMPTY_1": "1CR24AI019",
+      "__EMPTY_2": "ARAVINDH BALAJI",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 17,
+      "__EMPTY_1": "1CR24AI020",
+      "__EMPTY_2": "ARJUN RAGHU",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 18,
+      "__EMPTY_1": "1CR24AI021",
+      "__EMPTY_2": "ARPITH A",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 19,
+      "__EMPTY_1": "1CR24AI022",
+      "__EMPTY_2": "AYESHA ANJUM",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 20,
+      "__EMPTY_1": "1CR24AI023",
+      "__EMPTY_2": "AAYUSH KUMAR YADAV",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 21,
+      "__EMPTY_1": "1CR24AI024",
+      "__EMPTY_2": "B M CHIRAG GOWDA",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 22,
+      "__EMPTY_1": "1CR24AI025",
+      "__EMPTY_2": "BADE HARI PREETHAM",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 23,
+      "__EMPTY_1": "1CR24AI026",
+      "__EMPTY_2": "BALAJI H M",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 24,
+      "__EMPTY_1": "1CR24AI027",
+      "__EMPTY_2": "BALAJI KEERTHI",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 25,
+      "__EMPTY_1": "1CR24AI028",
+      "__EMPTY_2": "BHAGYASHREE",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 26,
+      "__EMPTY_1": "1CR24AI029",
+      "__EMPTY_2": "BINON KHATRI SUBEDI",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 27,
+      "__EMPTY_1": "1CR24AI030",
+      "__EMPTY_2": "CHAITHANYA V SHETTY",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 28,
+      "__EMPTY_1": "1CR24AI031",
+      "__EMPTY_2": "CHANDANA M",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 29,
+      "__EMPTY_1": "1CR24AI032",
+      "__EMPTY_2": "CHETANKUMAR C M",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 30,
+      "__EMPTY_1": "1CR24AI033",
+      "__EMPTY_2": "DALAVAI VAISHNAVI",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 31,
+      "__EMPTY_1": "1CR24AI034",
+      "__EMPTY_2": "DEEPAK AMBALI",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 32,
+      "__EMPTY_1": "1CR24AI035",
+      "__EMPTY_2": "DEEPESH KUMAR KOTTA",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 33,
+      "__EMPTY_1": "1CR24AI036",
+      "__EMPTY_2": "DHANUSH A",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 34,
+      "__EMPTY_1": "1CR24AI037",
+      "__EMPTY_2": "DHRUVA DEVAIAH P M",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 35,
+      "__EMPTY_1": "1CR24AI038",
+      "__EMPTY_2": "DISHA PAI",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 36,
+      "__EMPTY_1": "1CR24AI039",
+      "__EMPTY_2": "DIVYA N",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 37,
+      "__EMPTY_1": "1CR24AI040",
+      "__EMPTY_2": "E ROHITH",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 38,
+      "__EMPTY_1": "1CR24AI041",
+      "__EMPTY_2": "FARHAN KHAN",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 39,
+      "__EMPTY_1": "1CR24AI042",
+      "__EMPTY_2": "G NAGASHIVA SANJANA",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 40,
+      "__EMPTY_1": "1CR24AI043",
+      "__EMPTY_2": "GAAYATRI R",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 41,
+      "__EMPTY_1": "1CR24AI044",
+      "__EMPTY_2": "GOURI",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 42,
+      "__EMPTY_1": "1CR24AI045",
+      "__EMPTY_2": "GOWTHAM C N",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 43,
+      "__EMPTY_1": "1CR24AI046",
+      "__EMPTY_2": "HARITHA SHREE P",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 44,
+      "__EMPTY_1": "1CR24AI047",
+      "__EMPTY_2": "HARSH CHILIVERY",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 45,
+      "__EMPTY_1": "1CR24AI048",
+      "__EMPTY_2": "HARSHITA SHRIPAD SHETTY",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 46,
+      "__EMPTY_1": "1CR24AI050",
+      "__EMPTY_2": "HIMARASHMI N KADABAGERI",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 47,
+      "__EMPTY_1": "1CR24AI051",
+      "__EMPTY_2": "HRUTIK",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 48,
+      "__EMPTY_1": "1CR24AI052",
+      "__EMPTY_2": "J RAGHAVENDRA",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 49,
+      "__EMPTY_1": "1CR24AI053",
+      "__EMPTY_2": "JEEVAN A",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 50,
+      "__EMPTY_1": "1CR24AI054",
+      "__EMPTY_2": "K DEVA KOUSHIK",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 51,
+      "__EMPTY_1": "1CR24AI055",
+      "__EMPTY_2": "K LAKSHMI DEEKSHITHA",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 52,
+      "__EMPTY_1": "1CR24AI056",
+      "__EMPTY_2": "K SIDDIKSHITHA",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 53,
+      "__EMPTY_1": "1CR24AI057",
+      "__EMPTY_2": "KAMBHAM SAI BHARGAV REDDY",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 54,
+      "__EMPTY_1": "1CR24AI058",
+      "__EMPTY_2": "KANCHAN BHATTARAI",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 55,
+      "__EMPTY_1": "1CR24AI059",
+      "__EMPTY_2": "KATRAGADDA DEEPTHI SRI",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 56,
+      "__EMPTY_1": "1CR24AI060",
+      "__EMPTY_2": "KAUSHIK M",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 57,
+      "__EMPTY_1": "1CR24AI061",
+      "__EMPTY_2": "KAUSTUV KHANAL",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 58,
+      "__EMPTY_1": "1CR24AI062",
+      "__EMPTY_2": "KISHOR M",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 59,
+      "__EMPTY_1": "1CR24AI064",
+      "__EMPTY_2": "KRISHNA KUMAR YADAV",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 60,
+      "__EMPTY_1": "1CR24AI065",
+      "__EMPTY_2": "KRUPA PRAMOD PATTANSHETTI",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 61,
+      "__EMPTY_1": "1CR24AI066",
+      "__EMPTY_2": "LINGARAJ",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 62,
+      "__EMPTY_1": "1CR24AI067",
+      "__EMPTY_2": "M PALLAVI",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 63,
+      "__EMPTY_1": "1CR24AI068",
+      "__EMPTY_2": "MALLESH N",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 64,
+      "__EMPTY_1": "1CR24AI069",
+      "__EMPTY_2": "MALLIKARJUN MALIYAPPA KALAPPAGOL",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 65,
+      "__EMPTY_1": "1CR24AI070",
+      "__EMPTY_2": "MANAVI LAL",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 66,
+      "__EMPTY_1": "1CR24AI071",
+      "__EMPTY_2": "MANISH CHANDRA RATURI",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 70,
+      "__EMPTY_1": "1CR25AI400",
+      "__EMPTY_2": "ABHISHEK R GOUDAR",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 68,
+      "__EMPTY_1": "1CR25AI402",
+      "__EMPTY_2": "GAJENDRA SHEKHARAPPA GUDIHINDAL",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 67,
+      "__EMPTY_1": "1CR25AI403",
+      "__EMPTY_2": "JOBEDWIN R",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 71,
+      "__EMPTY_1": "1CR25AI407",
+      "__EMPTY_2": "V M PUSHPA",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 69,
+      "__EMPTY_1": "1CR25AI408",
+      "__EMPTY_2": "RIDA FATIMAH M",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 72,
+      "__EMPTY_1": "1CR25AI410",
+      "__EMPTY_2": "THARUN G",
+      "__EMPTY_3": "A"
+    },
+    {
+      "__EMPTY": 73,
+      "__EMPTY_1": "1CR25AI411",
+      "__EMPTY_2": "YOGANANDA G C",
+      "__EMPTY_3": "A"
+    }
+  ],
+  "5B": [
+    {
+      "__EMPTY": "Sl No.",
+      "__EMPTY_1": "USN",
+      "__EMPTY_2": "Name",
+      "__EMPTY_3": "Section"
+    },
+    {
+      "__EMPTY": 1,
+      "__EMPTY_1": "1CR24AI072",
+      "__EMPTY_2": "Manvitha Suresh",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 2,
+      "__EMPTY_1": "1CR24AI073",
+      "__EMPTY_2": "Mayank Kumar",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 3,
+      "__EMPTY_1": "1CR24AI074",
+      "__EMPTY_2": "Minal Venkatesha Poppur",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 4,
+      "__EMPTY_1": "1CR24AI075",
+      "__EMPTY_2": "Mohammed Yousuf Nakhuda",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 5,
+      "__EMPTY_1": "1CR24AI076",
+      "__EMPTY_2": "Nimisha Anand",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 6,
+      "__EMPTY_1": "1CR24AI077",
+      "__EMPTY_2": "Niyati Saxena",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 7,
+      "__EMPTY_1": "1CR24AI078",
+      "__EMPTY_2": "O Thoran",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 8,
+      "__EMPTY_1": "1CR24AI080",
+      "__EMPTY_2": "P Kedarnath",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 9,
+      "__EMPTY_1": "1CR24AI081",
+      "__EMPTY_2": "Pallapothu Manoj Kumar",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 10,
+      "__EMPTY_1": "1CR24AI082",
+      "__EMPTY_2": "Pankhuri",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 11,
+      "__EMPTY_1": "1CR24AI083",
+      "__EMPTY_2": "Parmbeer Singh",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 12,
+      "__EMPTY_1": "1CR24AI084",
+      "__EMPTY_2": "Pavan Chikurate",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 13,
+      "__EMPTY_1": "1CR24AI085",
+      "__EMPTY_2": "Pavithra N",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 14,
+      "__EMPTY_1": "1CR24AI086",
+      "__EMPTY_2": "Pooja S",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 15,
+      "__EMPTY_1": "1CR24AI087",
+      "__EMPTY_2": "Prabhash Pal",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 16,
+      "__EMPTY_1": "1CR24AI088",
+      "__EMPTY_2": "Prajwal N Marangappanavar",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 17,
+      "__EMPTY_1": "1CR24AI089",
+      "__EMPTY_2": "Praveen",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 18,
+      "__EMPTY_1": "1CR24AI091",
+      "__EMPTY_2": "Priyanka S",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 19,
+      "__EMPTY_1": "1CR24AI092",
+      "__EMPTY_2": "Punith Yadav B N",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 20,
+      "__EMPTY_1": "1CR24AI093",
+      "__EMPTY_2": "Punya A Shetty",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 21,
+      "__EMPTY_1": "1CR24AI094",
+      "__EMPTY_2": "Punyashree L P",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 22,
+      "__EMPTY_1": "1CR24AI095",
+      "__EMPTY_2": "Purvika R Bagalkot",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 23,
+      "__EMPTY_1": "1CR24AI096",
+      "__EMPTY_2": "R Akshitha",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 24,
+      "__EMPTY_1": "1CR24AI097",
+      "__EMPTY_2": "R G Yarrisha",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 25,
+      "__EMPTY_1": "1CR24AI098",
+      "__EMPTY_2": "Raghu Raman M",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 26,
+      "__EMPTY_1": "1CR24AI099",
+      "__EMPTY_2": "Rahul",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 27,
+      "__EMPTY_1": "1CR24AI100",
+      "__EMPTY_2": "Rajanya Sarkar",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 28,
+      "__EMPTY_1": "1CR24AI101",
+      "__EMPTY_2": "Rajat Rautela",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 29,
+      "__EMPTY_1": "1CR24AI102",
+      "__EMPTY_2": "Ranjitha.v",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 30,
+      "__EMPTY_1": "1CR24AI103",
+      "__EMPTY_2": "Rayaprolu Samiksha",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 31,
+      "__EMPTY_1": "1CR24AI104",
+      "__EMPTY_2": "Rhishav Dhali",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 32,
+      "__EMPTY_1": "1CR24AI105",
+      "__EMPTY_2": "Rishi G C",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 33,
+      "__EMPTY_1": "1CR24AI106",
+      "__EMPTY_2": "Rithesh",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 34,
+      "__EMPTY_1": "1CR24AI107",
+      "__EMPTY_2": "Ritika Yadav",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 35,
+      "__EMPTY_1": "1CR24AI108",
+      "__EMPTY_2": "Sadan A",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 36,
+      "__EMPTY_1": "1CR24AI109",
+      "__EMPTY_2": "Sai Charan T N",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 37,
+      "__EMPTY_1": "1CR24AI110",
+      "__EMPTY_2": "Sailesh Das",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 38,
+      "__EMPTY_1": "1CR24AI111",
+      "__EMPTY_2": "Sajal S Esh",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 39,
+      "__EMPTY_1": "1CR24AI112",
+      "__EMPTY_2": "Samiksha Yadav",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 40,
+      "__EMPTY_1": "1CR24AI114",
+      "__EMPTY_2": "Sania",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 41,
+      "__EMPTY_1": "1CR24AI115",
+      "__EMPTY_2": "Sanjana Bakshi",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 42,
+      "__EMPTY_1": "1CR24AI116",
+      "__EMPTY_2": "Sanjana R",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 43,
+      "__EMPTY_1": "1CR24AI117",
+      "__EMPTY_2": "Sanket Mathapati",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 44,
+      "__EMPTY_1": "1CR24AI117",
+      "__EMPTY_2": "Sanket Mathapati",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 45,
+      "__EMPTY_1": "1CR24AI118",
+      "__EMPTY_2": "Sanskriti Dahal",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 46,
+      "__EMPTY_1": "1CR24AI119",
+      "__EMPTY_2": "Shalini Shree S",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 47,
+      "__EMPTY_1": "1CR24AI120",
+      "__EMPTY_2": "Shivaraj Sangshetty",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 48,
+      "__EMPTY_1": "1CR24AI121",
+      "__EMPTY_2": "Shreesha S",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 49,
+      "__EMPTY_1": "1CR24AI122",
+      "__EMPTY_2": "Shreya Seal",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 50,
+      "__EMPTY_1": "1CR24AI123",
+      "__EMPTY_2": "Shreyaa U",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 51,
+      "__EMPTY_1": "1CR24AI124",
+      "__EMPTY_2": "Shreyas Kumar N",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 52,
+      "__EMPTY_1": "1CR24AI125",
+      "__EMPTY_2": "Shruthika M",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 53,
+      "__EMPTY_1": "1CR24AI126",
+      "__EMPTY_2": "Shweta Pawar",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 54,
+      "__EMPTY_1": "1CR24AI127",
+      "__EMPTY_2": "Sowmya Shree R",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 55,
+      "__EMPTY_1": "1CR24AI128",
+      "__EMPTY_2": "Sparsha S R",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 56,
+      "__EMPTY_1": "1CR24AI129",
+      "__EMPTY_2": "Srujan J Sunkad",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 57,
+      "__EMPTY_1": "1CR24AI130",
+      "__EMPTY_2": "Sukanya Kalasad",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 58,
+      "__EMPTY_1": "1CR24AI131",
+      "__EMPTY_2": "Suman Thapa",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 59,
+      "__EMPTY_1": "1CR24AI132",
+      "__EMPTY_2": "Sumeet Channabasu Ganagi",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 60,
+      "__EMPTY_1": "1CR24AI133",
+      "__EMPTY_2": "Syed Asrar Hussain",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 61,
+      "__EMPTY_1": "1CR24AI134",
+      "__EMPTY_2": "Syed Mohammed Abbas",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 62,
+      "__EMPTY_1": "1CR24AI133",
+      "__EMPTY_2": "SYED ASRAR HUSSAIN",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 63,
+      "__EMPTY_1": "1CR24AI135",
+      "__EMPTY_2": "Tharun R",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 64,
+      "__EMPTY_1": "1CR24AI137",
+      "__EMPTY_2": "Varunkumar R V",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 65,
+      "__EMPTY_1": "1CR24AI138",
+      "__EMPTY_2": "Vatsalya Gupta",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 66,
+      "__EMPTY_1": "1CR24AI139",
+      "__EMPTY_2": "Venkatesh M N",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 67,
+      "__EMPTY_1": "1CR24AI140",
+      "__EMPTY_2": "Vidyadhar",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 68,
+      "__EMPTY_1": "1CR24AI141",
+      "__EMPTY_2": "Yuvraj Atri",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 69,
+      "__EMPTY_1": "1CR25AI401",
+      "__EMPTY_2": "Aryan Rathod",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 70,
+      "__EMPTY_1": "1CR25AI402",
+      "__EMPTY_2": "GAJENDRA SHEKHARAPPA GUDIHINDAL",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 71,
+      "__EMPTY_1": "1CR25AI404",
+      "__EMPTY_2": "Kubera K N",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 72,
+      "__EMPTY_1": "1CR25AI405",
+      "__EMPTY_2": "Nagaraj Kadabi",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 73,
+      "__EMPTY_1": "1CR25AI406",
+      "__EMPTY_2": "Nitin Ishwar Naik",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 74,
+      "__EMPTY_1": "1CR25AI409",
+      "__EMPTY_2": "Sandhya S",
+      "__EMPTY_3": "B"
+    },
+    {
+      "__EMPTY": 75,
+      "__EMPTY_1": "1CR25AI412",
+      "__EMPTY_2": "Syed Zakaria",
+      "__EMPTY_3": "B"
+    }
+  ],
+  "5CSE-AIML": [
+    {
+      "__EMPTY": "Dont touch columns  A,B,C,D",
+      "__EMPTY_1": "Dont touch columns  A,B,C,DNOTE : DONT TOUCH COLUMNS A,B,C,D",
+      "__EMPTY_2": "NOTE : DONT TOUCH COLUMNS A,B,C,D"
+    },
+    {
+      "__EMPTY": "Sl No.",
+      "__EMPTY_1": "USN",
+      "__EMPTY_2": "Name",
+      "__EMPTY_3": "Section"
+    },
+    {
+      "__EMPTY": 1,
+      "__EMPTY_1": "1CR23CI033",
+      "__EMPTY_2": "P R Harsha Reddy(Rejoined)",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 2,
+      "__EMPTY_1": "1CR24CI002",
+      "__EMPTY_2": "AMOGH SAI YKUNTAM",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 3,
+      "__EMPTY_1": "1CR24CI003",
+      "__EMPTY_2": "Ananya",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 4,
+      "__EMPTY_1": "1CR24CI004",
+      "__EMPTY_2": "Angelina Georgy",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 5,
+      "__EMPTY_1": "1CR24CI005",
+      "__EMPTY_2": "ANIRUDDH TIRUMALASETTY",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 6,
+      "__EMPTY_1": "1CR24CI006",
+      "__EMPTY_2": "Arpita Chavan",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 7,
+      "__EMPTY_1": "1CR24CI007",
+      "__EMPTY_2": "Arshitha S",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 8,
+      "__EMPTY_1": "1CR24CI008",
+      "__EMPTY_2": "BACHU MOKSHITHAA",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 9,
+      "__EMPTY_1": "1CR24CI009",
+      "__EMPTY_2": "BHUMIKA SHASHIDHAR",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 10,
+      "__EMPTY_1": "1CR24CI010",
+      "__EMPTY_2": "BHUVANAGIRI AKSHITA",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 11,
+      "__EMPTY_1": "1CR24CI011",
+      "__EMPTY_2": "Chandan T M",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 12,
+      "__EMPTY_1": "1CR24CI012",
+      "__EMPTY_2": "CHARMITHA A",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 13,
+      "__EMPTY_1": "1CR24CI013",
+      "__EMPTY_2": "Devika G",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 14,
+      "__EMPTY_1": "1CR24CI014",
+      "__EMPTY_2": "DIVYA P",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 15,
+      "__EMPTY_1": "1CR24CI015",
+      "__EMPTY_2": "Gagan Y",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 16,
+      "__EMPTY_1": "1CR24CI016",
+      "__EMPTY_2": "GURRAM DANESH",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 17,
+      "__EMPTY_1": "1CR24CI018",
+      "__EMPTY_2": "JANHVI VATSA",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 18,
+      "__EMPTY_1": "1CR24CI019",
+      "__EMPTY_2": "K THANUSHKA REDDY",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 19,
+      "__EMPTY_1": "1CR24CI021",
+      "__EMPTY_2": "Kolkar Yogeswar",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 20,
+      "__EMPTY_1": "1CR24CI022",
+      "__EMPTY_2": "KOTHAMASI PRESITHA SALONI",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 21,
+      "__EMPTY_1": "1CR24CI023",
+      "__EMPTY_2": "M NANNE KHADAR BASHA",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 22,
+      "__EMPTY_1": "1CR24CI024",
+      "__EMPTY_2": "Madhav kumar",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 23,
+      "__EMPTY_1": "1CR24CI025",
+      "__EMPTY_2": "MAYUR RAVI KUMAR",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 24,
+      "__EMPTY_1": "1CR24CI026",
+      "__EMPTY_2": "Meka Netra Sri Lakshmi",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 25,
+      "__EMPTY_1": "1CR24CI027",
+      "__EMPTY_2": "Muddasir Mugutsab Sanadi",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 26,
+      "__EMPTY_1": "1CR24CI028",
+      "__EMPTY_2": "N AKASH KINI",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 27,
+      "__EMPTY_1": "1CR24CI029",
+      "__EMPTY_2": "NEHA KEERTHIRAJ SHETTY",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 28,
+      "__EMPTY_1": "1CR24CI030",
+      "__EMPTY_2": "Neha Pandey",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 29,
+      "__EMPTY_1": "1CR24CI031",
+      "__EMPTY_2": "NIKHIL MUKUNDA",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 30,
+      "__EMPTY_1": "1CR24CI032",
+      "__EMPTY_2": "NISHANTH K S",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 31,
+      "__EMPTY_1": "1CR24CI033",
+      "__EMPTY_2": "Nithyashree J",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 32,
+      "__EMPTY_1": "1CR24CI034",
+      "__EMPTY_2": "P S Dhanush Kumar",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 33,
+      "__EMPTY_1": "1CR24CI035",
+      "__EMPTY_2": "PALLAVI R CHALAGERI",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 34,
+      "__EMPTY_1": "1CR24CI036",
+      "__EMPTY_2": "PAVITHRA PRIYANKA P C",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 35,
+      "__EMPTY_1": "1CR24CI037",
+      "__EMPTY_2": "PRANAV C G",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 36,
+      "__EMPTY_1": "1CR24CI038",
+      "__EMPTY_2": "PRANIT M",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 37,
+      "__EMPTY_1": "1CR24CI039",
+      "__EMPTY_2": "PRATYUSH SINGH",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 38,
+      "__EMPTY_1": "1CR24CI040",
+      "__EMPTY_2": "Prema subhasri R",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 39,
+      "__EMPTY_1": "1CR24CI041",
+      "__EMPTY_2": "PRINCE KUMAR",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 40,
+      "__EMPTY_1": "1CR24CI042",
+      "__EMPTY_2": "PULAK KUMAR SAHA",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 41,
+      "__EMPTY_1": "1CR24CI043",
+      "__EMPTY_2": "PUPPALA BHAVYASHREE",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 42,
+      "__EMPTY_1": "1CR24CI045",
+      "__EMPTY_2": "RAKESH NANDIKOLAMATH",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 43,
+      "__EMPTY_1": "1CR24CI046",
+      "__EMPTY_2": "Rigzen Stanba",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 44,
+      "__EMPTY_1": "1CR24CI047",
+      "__EMPTY_2": "ROHIT KUMAR",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 45,
+      "__EMPTY_1": "1CR24CI048",
+      "__EMPTY_2": "RUDRA SHUKLA",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 46,
+      "__EMPTY_1": "1CR24CI049",
+      "__EMPTY_2": "S Danush reddy",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 47,
+      "__EMPTY_1": "1CR24CI050",
+      "__EMPTY_2": "SADHANA D",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 48,
+      "__EMPTY_1": "1CR24CI051",
+      "__EMPTY_2": "SAI AASHISH SINGARAJU",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 49,
+      "__EMPTY_1": "1CR24CI052",
+      "__EMPTY_2": "Sai krisha P",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 50,
+      "__EMPTY_1": "1CR24CI053",
+      "__EMPTY_2": "Saleem Mardanasab Aragiddi",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 51,
+      "__EMPTY_1": "1CR24CI054",
+      "__EMPTY_2": "SATWIK S NAIK",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 52,
+      "__EMPTY_1": "1CR24CI055",
+      "__EMPTY_2": "SEJAL KUMARI",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 53,
+      "__EMPTY_1": "1CR24CI056",
+      "__EMPTY_2": "SHRIYA DINKAR",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 54,
+      "__EMPTY_1": "1CR24CI057",
+      "__EMPTY_2": "Sirisha S",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 55,
+      "__EMPTY_1": "1CR24CI058",
+      "__EMPTY_2": "Smitha C",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 56,
+      "__EMPTY_1": "1CR24CI059",
+      "__EMPTY_2": "SURAJ KUMAR",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 57,
+      "__EMPTY_1": "1CR24CI060",
+      "__EMPTY_2": "Sweety Priya",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 58,
+      "__EMPTY_1": "1CR24CI061",
+      "__EMPTY_2": "T S sneha",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 59,
+      "__EMPTY_1": "1CR24CI062",
+      "__EMPTY_2": "Tammisetty Anand kumar",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 60,
+      "__EMPTY_1": "1CR24CI063",
+      "__EMPTY_2": "Thanmay DR",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 61,
+      "__EMPTY_1": "1CR24CI064",
+      "__EMPTY_2": "Varsha M",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 62,
+      "__EMPTY_1": "1CR24CI065",
+      "__EMPTY_2": "Varunikha Vipin",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 63,
+      "__EMPTY_1": "1CR24CI066",
+      "__EMPTY_2": "Abhijeet Pratap Singh",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 64,
+      "__EMPTY_1": "1CR24CI067",
+      "__EMPTY_2": "RATNAPRIYA",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 65,
+      "__EMPTY_1": "1CR24CI068",
+      "__EMPTY_2": "Sathvika J     ",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 66,
+      "__EMPTY_1": "1CR25CI400",
+      "__EMPTY_2": "Drishty kumari",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 67,
+      "__EMPTY_1": "1CR25CI401",
+      "__EMPTY_2": "LALITH KISHORE M",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 68,
+      "__EMPTY_1": "1CR25CI402",
+      "__EMPTY_2": "Vijay mansur",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 69,
+      "__EMPTY_1": "1CR25CI403",
+      "__EMPTY_2": "MANJUNATHA K B",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 70,
+      "__EMPTY_1": "1CR25CI404",
+      "__EMPTY_2": "NAYAN MABLESHWAR ARER",
+      "__EMPTY_3": "C"
+    },
+    {
+      "__EMPTY": 71,
+      "__EMPTY_1": "1CR25CI405",
+      "__EMPTY_2": "Shashank P Reddy",
+      "__EMPTY_3": "C"
+    }
+  ]
+}
