@@ -8,7 +8,7 @@ export function Shell({ children }: { children: ReactNode }) {
       <Sidebar />
       <div className="flex flex-col flex-1 min-w-0">
         <Header />
-        <main className="flex-1 overflow-y-auto">
+        <main className="flex-1 overflow-y-auto app-scrollbar">
           {children}
         </main>
       </div>

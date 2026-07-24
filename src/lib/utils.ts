@@ -130,12 +130,15 @@ export function computeClassStats(results: StudentResult[]) {
   if (results.length === 0) return { total: 0, averageSgpa: 0, passRate: 0, topper: null };
 
   const passed = results.filter(r => r.result === 'PASS');
-  const totalSgpa = results.reduce((acc, curr) => acc + curr.sgpa, 0);
+  const sgpaResults = results.filter((student) => !(student.result === 'FAIL' && student.sgpa === 0));
+  const totalSgpa = sgpaResults.reduce((acc, curr) => acc + curr.sgpa, 0);
   const topStudent = results.reduce((prev, current) => (prev && prev.sgpa > current.sgpa) ? prev : current, results[0] || null);
 
   return {
     total: results.length,
-    averageSgpa: Number((totalSgpa / results.length).toFixed(2)),
+    averageSgpa: sgpaResults.length > 0
+      ? Number((totalSgpa / sgpaResults.length).toFixed(2))
+      : 0,
     passRate: Number(((passed.length / results.length) * 100).toFixed(1)),
     topper: topStudent
   };

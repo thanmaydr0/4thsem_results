@@ -11,7 +11,7 @@ const navItems = [
 
 export function Sidebar() {
   return (
-    <div className="w-[200px] border-r border-border bg-background flex flex-col h-screen">
+    <div className="w-[200px] border-r border-border bg-background flex flex-col h-screen overflow-y-auto app-scrollbar">
       <div className="p-4 py-6">
         <h2 className="text-lg font-semibold tracking-tight text-foreground">VTU Results</h2>
         <p className="text-xs text-muted-foreground">Analytics Platform</p>
