@@ -870,3 +870,28 @@ export const SECTION_DATA: Record<string, { usn: string; name: string }[]> = {
     }
   ]
 };
+
+const normalizeStudentName = (name: string) =>
+  name.trim().toUpperCase().replace(/\s+/g, ' ');
+
+/** Resolves a student's section from the local roster when the API/database has no section. */
+export function findStudentSection(usn?: string, name?: string): string {
+  const normalizedUsn = usn?.trim().toUpperCase();
+  const normalizedName = name ? normalizeStudentName(name) : '';
+
+  for (const [section, students] of Object.entries(SECTION_DATA)) {
+    if (normalizedUsn && students.some((student) => student.usn.toUpperCase() === normalizedUsn)) {
+      return section;
+    }
+  }
+
+  if (normalizedName) {
+    for (const [section, students] of Object.entries(SECTION_DATA)) {
+      if (students.some((student) => normalizeStudentName(student.name) === normalizedName)) {
+        return section;
+      }
+    }
+  }
+
+  return '';
+}

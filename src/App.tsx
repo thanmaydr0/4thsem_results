@@ -1,8 +1,17 @@
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { Shell } from "./components/layout/shell";
+import DashboardPage from "./pages/dashboard";
+import FetchPage from "./pages/fetch";
+import ResultsPage from "./pages/results";
+import StudentPage from "./pages/student";
+import AnalyticsPage from "./pages/analytics";
+
 import { useState, useEffect } from "react";
 import { Search, Loader2, AlertCircle, CheckCircle2, Play, Download } from "lucide-react";
 import { cn, runWithConcurrency, calculate4thSemSgpa } from "./lib/utils";
 import { fetchResult } from "./lib/api";
 import { SECTION_DATA } from "./lib/usn_data";
+import { useStore } from "./lib/store";
 
 type SectionKey = keyof typeof SECTION_DATA;
 type FetchStatus = "PENDING" | "FETCHING" | "DONE" | "ERROR";
@@ -15,7 +24,7 @@ interface BulkStudent {
   error?: string;
 }
 
-function App() {
+export function OldApp() {
   const [activeTab, setActiveTab] = useState<"SINGLE" | "BULK">("BULK");
 
   // Single Fetch State
@@ -526,4 +535,24 @@ function App() {
   );
 }
 
-export default App;
+export default function App() {
+  const loadFromSupabase = useStore(s => s.loadFromSupabase);
+
+  useEffect(() => {
+    loadFromSupabase().catch(console.error);
+  }, [loadFromSupabase]);
+
+  return (
+    <Router>
+      <Shell>
+        <Routes>
+          <Route path="/" element={<DashboardPage />} />
+          <Route path="/fetch" element={<FetchPage />} />
+          <Route path="/results" element={<ResultsPage />} />
+          <Route path="/results/:usn" element={<StudentPage />} />
+          <Route path="/analytics" element={<AnalyticsPage />} />
+        </Routes>
+      </Shell>
+    </Router>
+  );
+}
