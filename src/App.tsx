@@ -12,6 +12,7 @@ import { cn, runWithConcurrency, calculate4thSemSgpa } from "./lib/utils";
 import { fetchResult } from "./lib/api";
 import { SECTION_DATA } from "./lib/usn_data";
 import { useStore } from "./lib/store";
+import { SUBJECT_CODES } from "./lib/constants";
 
 type SectionKey = keyof typeof SECTION_DATA;
 type FetchStatus = "PENDING" | "FETCHING" | "DONE" | "ERROR";
@@ -164,8 +165,6 @@ export function OldApp() {
   const bulkComplete = !bulkRunning && fetchedStudents > 0 && fetchedStudents === totalStudents;
 
   // CSV Export
-  const SUBJECT_CODES = ['BCS401', 'BAD402', 'BCS403', 'BCSL404', 'BBOC407', 'BUHK408', 'BMUK459', 'BCS405A', 'BDSL456C'];
-
   const handleExportCsv = () => {
     const subjectHeaders = SUBJECT_CODES.flatMap(code => [
       `${code}_Int`, `${code}_Ext`, `${code}_Total`, `${code}_Result`

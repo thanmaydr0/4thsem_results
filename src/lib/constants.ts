@@ -8,6 +8,7 @@ export const CREDIT_MAP: Record<string, number> = {
   'BMUK459': 0,
   'BPEK459': 0,
   'BNSK459': 0,
+  'BYOK459': 0,
   'BCS405A': 3,
   'BDSL456C': 1,
 };
@@ -24,6 +25,7 @@ export const SUBJECT_CODES = [
   'BMUK459',
   'BPEK459',
   'BNSK459',
+  'BYOK459',
   'BCS405A',
   'BDSL456C'
 ];
@@ -38,6 +40,7 @@ export const SUBJECT_NAMES: Record<string, string> = {
   'BMUK459': 'Music',
   'BPEK459': 'Physical Education',
   'BNSK459': 'National Service Scheme',
+  'BYOK459': 'Yoga',
   'BCS405A': 'Discrete Mathematical Structures',
   'BDSL456C': 'MERN',
 };

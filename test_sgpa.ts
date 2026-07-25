@@ -8,6 +8,7 @@ const sampleSubjects = [
   { code: 'BBOC407', total: 45, passed: true },
   { code: 'BUHK408', total: 80, passed: true },
   { code: 'BMUK459', total: 95, passed: true },
+  { code: 'BYOK459', total: 95, passed: true },
   { code: 'BCS405A', total: 77, passed: true },
   { code: 'BDSL456C', total: 56, passed: true }
 ];
