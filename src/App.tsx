@@ -5,6 +5,7 @@ import FetchPage from "./pages/fetch";
 import ResultsPage from "./pages/results";
 import StudentPage from "./pages/student";
 import AnalyticsPage from "./pages/analytics";
+import UploadAnalysisPage from "./pages/upload-analysis";
 
 import { useState, useEffect } from "react";
 import { Search, Loader2, AlertCircle, CheckCircle2, Play, Download } from "lucide-react";
@@ -550,6 +551,7 @@ export default function App() {
           <Route path="/results" element={<ResultsPage />} />
           <Route path="/results/:usn" element={<StudentPage />} />
           <Route path="/analytics" element={<AnalyticsPage />} />
+          <Route path="/upload-analysis" element={<UploadAnalysisPage />} />
         </Routes>
       </Shell>
     </Router>

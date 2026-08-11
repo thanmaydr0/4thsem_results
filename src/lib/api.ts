@@ -1,4 +1,4 @@
-import { calculate4thSemSgpa } from './utils';
+import { calculateSgpa } from './utils';
 import type { StudentResult, Subject } from './types';
 import { findStudentSection, SECTION_DATA } from './usn_data';
 
@@ -14,12 +14,23 @@ export interface FetchError {
   message: string;
 }
 
+export interface FetchResultOptions {
+  resultUrl?: string;
+  studentName?: string;
+  semester?: string;
+}
+
 /**
  * Fetches the result for a given USN via the Supabase Edge Function.
  * This is the raw, single-attempt fetch. Use fetchResultWithRetry for production calls.
  */
-export async function fetchResult(usn: string) {
+export async function fetchResult(usn: string, options: Pick<FetchResultOptions, 'resultUrl'> = {}) {
   const functionUrl = `${SUPABASE_URL}/functions/v1/vtu-result`;
+  const body: Record<string, string> = { usn };
+
+  if (options.resultUrl?.trim()) {
+    body.resultUrl = options.resultUrl.trim();
+  }
 
   try {
     const response = await fetch(functionUrl, {
@@ -28,7 +39,7 @@ export async function fetchResult(usn: string) {
         "Content-Type": "application/json",
         "Authorization": `Bearer ${SUPABASE_ANON_KEY}`,
       },
-      body: JSON.stringify({ usn })
+      body: JSON.stringify(body)
     });
 
     if (!response.ok) {
@@ -82,7 +93,8 @@ export async function fetchResultWithRetry(
   usn: string,
   section: string,
   onStatus?: RetryStatusCallback,
-  signal?: AbortSignal
+  signal?: AbortSignal,
+  options: FetchResultOptions = {}
 ): Promise<StudentResult> {
   while (true) {
     // Check for cancellation before each attempt
@@ -93,7 +105,7 @@ export async function fetchResultWithRetry(
     onStatus?.('fetching');
 
     try {
-      const data = await fetchResult(usn);
+      const data = await fetchResult(usn, { resultUrl: options.resultUrl });
 
       if (data.ok && data.summary) {
         const subjects: Subject[] = (data.summary.subjects || []).map((s: any) => ({
@@ -108,9 +120,9 @@ export async function fetchResultWithRetry(
             : !!s.passed,
         }));
 
-        const sgpa = calculate4thSemSgpa(subjects);
+        const sgpa = calculateSgpa(subjects, data.summary.sgpa);
 
-        let name = data.summary.name;
+        let name = data.summary.name || options.studentName;
         if (!name) {
           // Look up in SECTION_DATA
           for (const sec in SECTION_DATA) {
@@ -126,6 +138,7 @@ export async function fetchResultWithRetry(
           usn: data.summary.usn || usn,
           name: name || 'Unknown Student',
           section: section || findStudentSection(data.summary.usn || usn, name),
+          semester: data.summary.semester || options.semester,
           sgpa,
           result: data.summary.result === 'PASS' ? 'PASS' : 'FAIL',
           subjects,

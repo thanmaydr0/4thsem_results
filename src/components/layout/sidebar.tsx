@@ -1,10 +1,11 @@
 import { NavLink } from "react-router-dom";
-import { LayoutDashboard, DownloadCloud, Database, LineChart } from "lucide-react";
+import { LayoutDashboard, DownloadCloud, Database, LineChart, FileSpreadsheet } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const navItems = [
   { name: "Dashboard", href: "/", icon: LayoutDashboard },
   { name: "Fetch", href: "/fetch", icon: DownloadCloud },
+  { name: "Upload Analysis", href: "/upload-analysis", icon: FileSpreadsheet },
   { name: "Results", href: "/results", icon: Database },
   { name: "Analytics", href: "/analytics", icon: LineChart },
 ];

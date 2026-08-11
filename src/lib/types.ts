@@ -18,6 +18,7 @@ export interface StudentResult {
   usn: string;
   name: string;
   section: string;
+  semester?: string;
   sgpa: number;
   result: 'PASS' | 'FAIL';
   subjects: Subject[];

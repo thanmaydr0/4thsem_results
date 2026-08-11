@@ -1,7 +1,7 @@
 import { createClient } from '@supabase/supabase-js';
 import type { StudentResult } from './types';
 import { findStudentSection } from './usn_data';
-import { calculate4thSemSgpa } from './utils';
+import { calculateSgpa } from './utils';
 
 const supabaseUrl = import.meta.env.VITE_SUPABASE_URL;
 const supabaseAnonKey = import.meta.env.VITE_SUPABASE_ANON_KEY;
@@ -57,8 +57,9 @@ export async function getResults(section?: string): Promise<StudentResult[]> {
     usn: row.usn,
     name: row.name,
     section: row.section || findStudentSection(row.usn, row.name),
+    semester: row.semester,
     sgpa: Array.isArray(row.subjects) && row.subjects.length > 0
-      ? calculate4thSemSgpa(row.subjects)
+      ? calculateSgpa(row.subjects, row.sgpa)
       : Number(row.sgpa),
     result: row.overall_result as 'PASS' | 'FAIL',
     subjects: row.subjects || [],
@@ -100,8 +101,9 @@ export async function getStudentResult(usn: string): Promise<StudentResult | nul
     usn: data.usn,
     name: data.name,
     section: data.section || findStudentSection(data.usn, data.name),
+    semester: data.semester,
     sgpa: Array.isArray(data.subjects) && data.subjects.length > 0
-      ? calculate4thSemSgpa(data.subjects)
+      ? calculateSgpa(data.subjects, data.sgpa)
       : Number(data.sgpa),
     result: data.overall_result as 'PASS' | 'FAIL',
     subjects: data.subjects || [],

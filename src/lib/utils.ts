@@ -70,6 +70,60 @@ export function calculate4thSemSgpa(subjects: any[]): number {
   return Number((totalCreditPoints / TOTAL_CREDITS).toFixed(2));
 }
 
+export function calculateSgpa(subjects: any[], officialSgpa?: string | number | null): number {
+  const parsedOfficial = Number(officialSgpa);
+  if (Number.isFinite(parsedOfficial) && parsedOfficial >= 0) {
+    return Number(parsedOfficial.toFixed(2));
+  }
+
+  if (!subjects || !Array.isArray(subjects) || subjects.length === 0) return 0;
+
+  const hasFailedSubject = subjects.some((subject) => {
+    const subjectResult = String(subject?.result ?? '').trim().toUpperCase();
+    return subject?.passed === false || ['F', 'FAIL', 'FAILED'].includes(subjectResult);
+  });
+
+  if (hasFailedSubject) return 0;
+
+  const subjectsWithTotals = subjects.filter((subject) => subject?.passed !== false && subject?.total !== null && subject?.total !== undefined);
+  if (subjectsWithTotals.length === 0) return 0;
+
+  let weightedCreditPoints = 0;
+  let knownCredits = 0;
+
+  for (const subject of subjectsWithTotals) {
+    const code = String(subject.code || '').toUpperCase();
+    const credits = CREDIT_MAP[code];
+    if (credits === undefined) continue;
+
+    const gradePoint = gradePointForTotal(Number(subject.total));
+    weightedCreditPoints += gradePoint * credits;
+    knownCredits += credits;
+  }
+
+  if (knownCredits > 0) {
+    return Number((weightedCreditPoints / knownCredits).toFixed(2));
+  }
+
+  const totalGradePoints = subjectsWithTotals.reduce((sum, subject) => {
+    return sum + gradePointForTotal(Number(subject.total));
+  }, 0);
+
+  return Number((totalGradePoints / subjectsWithTotals.length).toFixed(2));
+}
+
+function gradePointForTotal(total: number): number {
+  if (!Number.isFinite(total)) return 0;
+
+  for (const scale of GRADE_SCALE) {
+    if (total >= scale.min) {
+      return scale.gradePoint;
+    }
+  }
+
+  return 0;
+}
+
 export function exportResultsToExcel(results: StudentResult[], filename: string) {
   const wb = XLSX.utils.book_new();
 
@@ -79,14 +133,16 @@ export function exportResultsToExcel(results: StudentResult[], filename: string)
       .toUpperCase()
       .replace(/^SECTION\s+|^SEC\s+/, '');
 
+  const subjectCodes = getSubjectCodesForResults(results);
+
   const generateSheetData = (sectionResults: StudentResult[]) => {
-    const subjectHeaders = SUBJECT_CODES.flatMap(code => [
+    const subjectHeaders = subjectCodes.flatMap(code => [
       `${code}_Int`, `${code}_Ext`, `${code}_Total`, `${code}_Result`
     ]);
-    const headers = ['USN', 'Name', 'SGPA', 'Status', ...subjectHeaders];
+    const headers = ['USN', 'Name', 'Section', 'Semester', 'SGPA', 'Status', ...subjectHeaders];
 
     const rows = sectionResults.map(s => {
-      const subjectCells = SUBJECT_CODES.flatMap(code => {
+      const subjectCells = subjectCodes.flatMap(code => {
         const sub = s.subjects.find((x) => x.code?.toUpperCase() === code);
         if (sub) {
           return [
@@ -102,6 +158,8 @@ export function exportResultsToExcel(results: StudentResult[], filename: string)
       return [
         s.usn,
         s.name,
+        s.section || '',
+        s.semester || '',
         Number(s.sgpa?.toFixed(2) ?? 0),
         s.result || '',
         ...subjectCells
@@ -111,19 +169,33 @@ export function exportResultsToExcel(results: StudentResult[], filename: string)
     return [headers, ...rows];
   };
 
-  // Always create all three section tabs, even when a section has no
-  // matching rows in the current export/filter.
-  for (const sec of ['A', 'B', 'C']) {
+  const sections = Array.from(new Set(results.map((r) => normalizeSection(r.section) || findStudentSection(r.usn, r.name)).filter(Boolean))).sort();
+  const sheetSections = sections.length > 0 ? sections : ['All'];
+
+  for (const sec of sheetSections) {
     const secData = results.filter((r) => {
       const resolvedSection = normalizeSection(r.section) || findStudentSection(r.usn, r.name);
-      return resolvedSection === sec;
+      return sec === 'All' || resolvedSection === sec;
     });
     const wsData = generateSheetData(secData);
     const ws = XLSX.utils.aoa_to_sheet(wsData);
-    XLSX.utils.book_append_sheet(wb, ws, `Section ${sec}`);
+    XLSX.utils.book_append_sheet(wb, ws, sec === 'All' ? 'Results' : `Section ${sec}`.slice(0, 31));
   }
 
   XLSX.writeFile(wb, filename.replace('.csv', '.xlsx'));
+}
+
+export function getSubjectCodesForResults(results: StudentResult[]): string[] {
+  const codes = new Set<string>();
+
+  for (const result of results) {
+    for (const subject of result.subjects || []) {
+      const code = subject.code?.trim().toUpperCase();
+      if (code) codes.add(code);
+    }
+  }
+
+  return Array.from(codes).sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
 }
 
 export function computeClassStats(results: StudentResult[]) {
